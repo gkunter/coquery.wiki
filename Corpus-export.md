@@ -1,0 +1,3 @@
+McEnery et al. (2012:34) point out that one advantage of using corpora -- replicability -- is lost with on-the-fly annotations. In order to address this issue, it would be good to have the feature to export an ad-hoc corpus into, say, an XML-encoded file, ideally a TEI-compatible one. 
+
+For example, researchers could compile their corpus from the web, or from text files, use the NTLK POS-tagger/tokenizer/lemmatizer to annotate it, and do their analysis. To make the corpus available to others, they export it to TEI, and put that file into a repository.
