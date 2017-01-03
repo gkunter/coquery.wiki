@@ -12,7 +12,7 @@
 * Bring back live updates for the visualizers
 * Ability to add, change, and resize lookup tables from the corpus manager
 * Add statistics: ~~Chi-Square test~~, Decision Tree
-* Add support for more corpora, e.g. GloWbE, ICE-GB, ~~Switchboard~~, CELEX-Dutch, CELEX-German, LOB, FLOB, FROWN, ICLE
+* Add support for more corpora, e.g. GloWbE, ICE-GB, ~~Switchboard~~, CELEX-Dutch, CELEX-German, LOB, FLOB, FROWN, ICLE, [CMDC](https://people.mpi-sws.org/~cristian/Cornell_Movie-Dialogs_Corpus.html)
 * Add generic TEI support (see issue #211)
 * Add support for all NLTK and [corpus-downloader](https://pypi.python.org/pypi/corpus-downloader/0.1.11) corpora?
 * ~~Add dialog to assign custom labels to values in a column~~
